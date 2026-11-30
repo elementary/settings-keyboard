@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-09 16:15+0000\n"
-"PO-Revision-Date: 2025-06-11 20:55+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "keyboard/hy/>\n"
 "Language: hy\n"
@@ -11,120 +11,124 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: src/Behavior/Behavior.vala:8 src/Plug.vala:128
 msgid "Show On-screen Keyboard"
-msgstr ""
+msgstr "Ցուցադրել էկրանային ստեղնաշարը"
 
 #: src/Behavior/Behavior.vala:30
 msgid "Delay:"
-msgstr ""
+msgstr "Ուշացում՝"
 
 #: src/Behavior/Behavior.vala:34
 msgid "Interval:"
-msgstr ""
+msgstr "Միջակայք՝"
 
 #: src/Behavior/Behavior.vala:43 src/Plug.vala:131
 msgid "Repeat Keys"
-msgstr ""
+msgstr "Ստեղների կրկնում"
 
 #: src/Behavior/Behavior.vala:66
 msgid "Speed:"
-msgstr ""
+msgstr "Արագություն՝"
 
 #: src/Behavior/Behavior.vala:70
 msgid "Duration:"
-msgstr ""
+msgstr "Տևողություն՝"
 
 #: src/Behavior/Behavior.vala:79 src/Plug.vala:130
 msgid "Cursor Blinking"
-msgstr ""
+msgstr "Կուրսորի թարթում"
 
 #: src/Behavior/Behavior.vala:108 src/Plug.vala:133
 msgid "Sticky Keys"
-msgstr ""
+msgstr "Կպչուն ստեղներ"
 
 #: src/Behavior/Behavior.vala:110
 msgid "Use ⌘, Alt, Ctrl, or Shift keys in sequence"
-msgstr ""
+msgstr "⌘, Alt, Ctrl կամ Shift ստեղներն օգտագործել հաջորդաբար"
 
 #: src/Behavior/Behavior.vala:125 src/Plug.vala:132
 msgid "Slow Keys"
-msgstr ""
+msgstr "Դանդաղ ստեղներ"
 
 #: src/Behavior/Behavior.vala:127
 msgid "Don't accept keypresses unless held"
-msgstr ""
+msgstr "Չընդունել ստեղնի սեղմումը, եթե ստեղնը սեղմած չի պահվում"
 
 #: src/Behavior/Behavior.vala:151 src/Plug.vala:129
 msgid "Bounce Keys"
-msgstr ""
+msgstr "Ցատկող ստեղներ"
 
 #: src/Behavior/Behavior.vala:153
 msgid "Ignore fast duplicate keypresses"
-msgstr ""
+msgstr "Անտեսել արագ կրկնվող սեղմումները"
 
 #: src/Behavior/Behavior.vala:171
 msgid "Event Alerts"
-msgstr ""
+msgstr "Իրադարձությունների ազդանշաններ"
 
 #: src/Behavior/Behavior.vala:172
 #, c-format
 msgid "Play a sound or flash the screen. %s"
-msgstr ""
+msgstr "Նվագարկել ձայն կամ փայլատակել էկրանը։ %s"
 
 #: src/Behavior/Behavior.vala:174
 msgid "Sound Settings…"
-msgstr ""
+msgstr "Ձայնի կարգավորումներ…"
 
 #: src/Behavior/Behavior.vala:179
 msgid "Caps Lock ⇪ or Num Lock keys are pressed"
-msgstr ""
+msgstr "Սեղմվում են Caps Lock ⇪ կամ Num Lock ստեղները"
 
 #: src/Behavior/Behavior.vala:180
 msgid "Bounce Keys are rejected"
-msgstr ""
+msgstr "Ցատկող ստեղները մերժվում են"
 
 #: src/Behavior/Behavior.vala:181
 msgid "Sticky Keys are pressed"
-msgstr ""
+msgstr "Սեղմվում են կպչուն ստեղները"
 
 #: src/Behavior/Behavior.vala:182
 msgid "Slow Keys are rejected"
-msgstr ""
+msgstr "Դանդաղ ստեղները մերժվում են"
 
 #: src/Behavior/Behavior.vala:198
 msgid "Type to test your settings"
-msgstr ""
+msgstr "Մուտքագրեք՝ կարգավորումները փորձարկելու համար"
 
 #. no_daemon_runnning view shown if IBus Daemon is not running
 #: src/InputMethod/InputMethod.vala:50
 msgid "IBus Daemon is not running"
-msgstr ""
+msgstr "IBus ֆոնային ծառայությունը չի աշխատում"
 
 #: src/InputMethod/InputMethod.vala:51
 msgid ""
 "IBus daemon must run in the background to enable or configure input method "
 "engines."
 msgstr ""
+"Մուտքագրման եղանակի շարժիչները միացնելու կամ կարգավորելու համար IBus ֆոնային "
+"ծառայությունը պետք է աշխատի հետին պլանում։"
 
 #: src/InputMethod/InputMethod.vala:60
 msgid "Start IBus Daemon"
-msgstr ""
+msgstr "Գործարկել IBus ֆոնային ծառայությունը"
 
 #: src/InputMethod/InputMethod.vala:61
 msgid "Can be managed in System Settings → Applications → Startup"
 msgstr ""
+"Կարելի է կառավարել այստեղ՝ Համակարգի կարգավորումներ → Հավելվածներ → "
+"Ինքնագործարկում"
 
 #. spawn_failed view shown if IBus Daemon is not running
 #: src/InputMethod/InputMethod.vala:67
 msgid "Could not start the IBus daemon"
-msgstr ""
+msgstr "Չհաջողվեց գործարկել IBus ֆոնային ծառայությունը"
 
 #: src/InputMethod/InputMethod.vala:105
 msgid "Add Engine…"
-msgstr ""
+msgstr "Ավելացնել շարժիչ…"
 
 #: src/InputMethod/InputMethod.vala:133 src/Layout/Widgets/Display.vala:181
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:134
@@ -133,7 +137,7 @@ msgstr "Հեռացնել"
 
 #: src/InputMethod/InputMethod.vala:149
 msgid "Switch engines:"
-msgstr ""
+msgstr "Փոխել շարժիչը՝"
 
 #. tree view to display the current layouts
 #. Layout switching keybinding
@@ -146,66 +150,66 @@ msgstr ""
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:89
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:347
 msgid "Disabled"
-msgstr ""
+msgstr "Անջատված"
 
 #: src/InputMethod/InputMethod.vala:166
 msgid "Show property panel:"
-msgstr ""
+msgstr "Ցուցադրել հատկությունների վահանակը՝"
 
 #: src/InputMethod/InputMethod.vala:173
 msgid "Do not show"
-msgstr ""
+msgstr "Չցուցադրել"
 
 #: src/InputMethod/InputMethod.vala:174
 msgid "Auto hide"
-msgstr ""
+msgstr "Ավտոմատ թաքցնել"
 
 #: src/InputMethod/InputMethod.vala:175
 msgid "Always show"
-msgstr ""
+msgstr "Միշտ ցուցադրել"
 
 #: src/InputMethod/InputMethod.vala:177
 msgid "Embed preedit text in application window:"
-msgstr ""
+msgstr "Նախնական խմբագրման տեքստը ներդնել հավելվածի պատուհանում՝"
 
 #: src/InputMethod/InputMethod.vala:403
 msgid "IBus Daemon"
-msgstr ""
+msgstr "IBus ֆոնային ծառայություն"
 
 #: src/InputMethod/InputMethod.vala:406
 msgid "Use and manage input methods"
-msgstr ""
+msgstr "Օգտագործել և կառավարել մուտքագրման եղանակները"
 
 #: src/InputMethod/InputMethod.vala:439
 msgid "Type to test your input method"
-msgstr ""
+msgstr "Մուտքագրեք՝ մուտքագրման եղանակը փորձարկելու համար"
 
 #: src/InputMethod/InputMethod.vala:442
 msgid "A keyboard layout is active"
-msgstr ""
+msgstr "Ստեղնաշարի դասավորությունն ակտիվ է"
 
 #: src/InputMethod/Installer/InstallList.vala:26
 msgid "Japanese"
-msgstr ""
+msgstr "Ճապոներեն"
 
 #: src/InputMethod/Installer/InstallList.vala:28
 msgid "Korean"
-msgstr ""
+msgstr "Կորեերեն"
 
 #: src/InputMethod/Installer/InstallList.vala:30
 msgid "Chinese"
-msgstr ""
+msgstr "Չինարեն"
 
 #. /TRANSLATORS: This text appears in a search entry and tell users to type some search word
 #. /to look for a input method engine they want to add.
 #. /It does not mean search engines in web browsers.
 #: src/InputMethod/Widgets/AddEngineDialog.vala:43
 msgid "Search engine"
-msgstr ""
+msgstr "Որոնել շարժիչ"
 
 #: src/InputMethod/Widgets/AddEngineDialog.vala:73
 msgid "Install Unlisted Engines…"
-msgstr ""
+msgstr "Տեղադրել ցանկում չներառված շարժիչներ…"
 
 #: src/InputMethod/Widgets/AddEngineDialog.vala:75
 #: src/InputMethod/Widgets/ProgressDialog.vala:60
@@ -216,271 +220,271 @@ msgstr "Չեղարկել"
 
 #: src/InputMethod/Widgets/AddEngineDialog.vala:77
 msgid "Add Engine"
-msgstr ""
+msgstr "Ավելացնել շարժիչ"
 
 #: src/InputMethod/Widgets/InstallEngineDialog.vala:24
 msgid "Choose an engine to install"
-msgstr ""
+msgstr "Ընտրեք տեղադրվող շարժիչը"
 
 #: src/InputMethod/Widgets/InstallEngineDialog.vala:25
 msgid "Select an engine from the list to install and use."
-msgstr ""
+msgstr "Ցանկից ընտրեք շարժիչ՝ այն տեղադրելու և օգտագործելու համար։"
 
 #: src/InputMethod/Widgets/InstallEngineDialog.vala:45
 msgid "Languages"
-msgstr ""
+msgstr "Լեզուներ"
 
 #: src/InputMethod/Widgets/InstallEngineDialog.vala:99
 msgid "Install"
-msgstr ""
+msgstr "Տեղադրել"
 
 #: src/InputMethod/Widgets/ProgressDialog.vala:47
 #, c-format
 msgid "Installing %s"
-msgstr ""
+msgstr "%s-ը տեղադրվում է"
 
 #: src/InputMethod/Widgets/ProgressDialog.vala:50
 #, c-format
 msgid "Removing %s"
-msgstr ""
+msgstr "%s-ը հեռացվում է"
 
 #. Caps Lock key functionality
 #: src/InputSources/XkbLayoutHandler.vala:95 src/Layout/Layout.vala:91
 #: src/Layout/Layout.vala:268 src/Layout/Widgets/AddLayoutDialog.vala:245
 #: src/Layout/Widgets/AddLayoutDialog.vala:249
 msgid "Default"
-msgstr "Նախնական"
+msgstr "Լռելյայն"
 
 #: src/Layout/Layout.vala:31
 msgid "Alt + Caps Lock"
-msgstr ""
+msgstr "Alt + Caps Lock"
 
 #: src/Layout/Layout.vala:32
 msgid "Alt + Shift"
-msgstr ""
+msgstr "Alt + Shift"
 
 #: src/Layout/Layout.vala:33
 msgid "Alt + Space"
-msgstr ""
+msgstr "Alt + Space"
 
 #: src/Layout/Layout.vala:34
 msgid "Both Shift keys together"
-msgstr ""
+msgstr "Երկու Shift ստեղները միասին"
 
 #: src/Layout/Layout.vala:35 src/Layout/Layout.vala:53
 #: src/Layout/Layout.vala:269
 msgid "Caps Lock"
-msgstr ""
+msgstr "Caps Lock"
 
 #: src/Layout/Layout.vala:36
 msgid "Ctrl + Alt"
-msgstr ""
+msgstr "Ctrl + Alt"
 
 #: src/Layout/Layout.vala:37
 msgid "Ctrl + Shift"
-msgstr ""
+msgstr "Ctrl + Shift"
 
 #: src/Layout/Layout.vala:38
 msgid "Shift + Caps Lock"
-msgstr ""
+msgstr "Shift + Caps Lock"
 
 #: src/Layout/Layout.vala:46
 msgid "Switch layout:"
-msgstr ""
+msgstr "Փոխել դասավորությունը՝"
 
 #: src/Layout/Layout.vala:54
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #: src/Layout/Layout.vala:55 src/Layout/Layout.vala:271
 #: src/Layout/Layout.vala:286
 msgid "Right Alt"
-msgstr ""
+msgstr "Աջ Alt"
 
 #: src/Layout/Layout.vala:56 src/Layout/Layout.vala:272
 #: src/Layout/Layout.vala:287
 msgid "Right Ctrl"
-msgstr ""
+msgstr "Աջ Ctrl"
 
 #: src/Layout/Layout.vala:57 src/Layout/Layout.vala:273
 #: src/Layout/Layout.vala:288
 msgid "Right ⌘"
-msgstr ""
+msgstr "Աջ ⌘"
 
 #: src/Layout/Layout.vala:65
 msgid "Compose key:"
-msgstr ""
+msgstr "Բաղադրման ստեղն՝"
 
 #: src/Layout/Layout.vala:74 src/Shortcuts/Backend/ShortcutsList.vala:178
 msgid "Applications Menu"
-msgstr ""
+msgstr "Հավելվածների ցանկ"
 
 #: src/Layout/Layout.vala:75 src/Shortcuts/Backend/ShortcutsList.vala:96
 msgid "Multitasking View"
-msgstr ""
+msgstr "Բազմախնդիր դիտում"
 
 #: src/Layout/Layout.vala:78
 msgid "⌘ key behavior:"
-msgstr ""
+msgstr "⌘ ստեղնի վարքը՝"
 
 #: src/Layout/Layout.vala:84
 msgid "Shortcut Overlay"
-msgstr ""
+msgstr "Դյուրանցումների ծածկույթ"
 
 #: src/Layout/Layout.vala:93
 msgid "as Backspace"
-msgstr ""
+msgstr "որպես Backspace"
 
 #: src/Layout/Layout.vala:94
 msgid "as Ctrl"
-msgstr ""
+msgstr "որպես Ctrl"
 
 #: src/Layout/Layout.vala:95
 msgid "as Escape"
-msgstr ""
+msgstr "որպես Escape"
 
 #: src/Layout/Layout.vala:96
 msgid "as Num Lock"
-msgstr ""
+msgstr "որպես Num Lock"
 
 #: src/Layout/Layout.vala:97
 msgid "as ⌘"
-msgstr ""
+msgstr "որպես ⌘"
 
 #: src/Layout/Layout.vala:98
 msgid "Swap with Ctrl"
-msgstr ""
+msgstr "Փոխատեղել Ctrl-ի հետ"
 
 #: src/Layout/Layout.vala:99
 msgid "Swap with Escape"
-msgstr ""
+msgstr "Փոխատեղել Escape-ի հետ"
 
 #: src/Layout/Layout.vala:107
 msgid "Caps Lock behavior:"
-msgstr ""
+msgstr "Caps Lock-ի վարքը՝"
 
 #: src/Layout/Layout.vala:255 src/Layout/Layout.vala:281
 msgid "Key to choose 3rd level:"
-msgstr ""
+msgstr "3-րդ մակարդակն ընտրելու ստեղն՝"
 
 #: src/Layout/Layout.vala:270
 msgid "Left Alt"
-msgstr ""
+msgstr "Ձախ Alt"
 
 #: src/Layout/Layout.vala:295
 msgid "Key to choose 5th level:"
-msgstr ""
+msgstr "5-րդ մակարդակն ընտրելու ստեղն՝"
 
 #: src/Layout/Layout.vala:312
 msgid "Kana Lock:"
-msgstr ""
+msgstr "Kana Lock՝"
 
 #: src/Layout/Layout.vala:319
 msgid "Nicola F Backspace:"
-msgstr ""
+msgstr "Nicola F Backspace՝"
 
 #: src/Layout/Layout.vala:326
 msgid "Hankaku Zenkaku as Escape:"
-msgstr ""
+msgstr "Hankaku Zenkaku-ն որպես Escape՝"
 
 #: src/Layout/Layout.vala:345
 msgid "Hangul/Hanja keys on Right Alt/Ctrl:"
-msgstr ""
+msgstr "Hangul/Hanja ստեղներն աջ Alt/Ctrl-ի վրա՝"
 
 #: src/Layout/Layout.vala:423
 msgid "Type to test your layout"
-msgstr ""
+msgstr "Մուտքագրեք՝ դասավորությունը փորձարկելու համար"
 
 #: src/Layout/Layout.vala:426
 msgid "Input Method is active"
-msgstr ""
+msgstr "Մուտքագրման եղանակն ակտիվ է"
 
 #: src/Layout/Widgets/AddLayoutDialog.vala:21
 msgid "Input Language"
-msgstr ""
+msgstr "Մուտքագրման լեզու"
 
 #: src/Layout/Widgets/AddLayoutDialog.vala:22
 msgid "Layout List"
-msgstr ""
+msgstr "Դասավորությունների ցանկ"
 
 #: src/Layout/Widgets/AddLayoutDialog.vala:42
 msgid "Search input language"
-msgstr ""
+msgstr "Որոնել մուտքագրման լեզու"
 
 #: src/Layout/Widgets/AddLayoutDialog.vala:102
 msgid "Preview Layout"
-msgstr ""
+msgstr "Նախադիտել դասավորությունը"
 
 #: src/Layout/Widgets/AddLayoutDialog.vala:152
 msgid "Add Layout"
-msgstr ""
+msgstr "Ավելացնել դասավորություն"
 
 #: src/Layout/Widgets/Display.vala:34
 msgid "Add Keyboard Layout…"
-msgstr ""
+msgstr "Ավելացնել ստեղնաշարի դասավորություն…"
 
 #: src/Layout/Widgets/Display.vala:185
 msgid "Move up"
-msgstr ""
+msgstr "Տեղափոխել վերև"
 
 #: src/Layout/Widgets/Display.vala:189
 msgid "Move down"
-msgstr ""
+msgstr "Տեղափոխել ներքև"
 
 #: src/Plug.vala:39
 msgid "Keyboard"
-msgstr ""
+msgstr "Ստեղնաշար"
 
 #: src/Plug.vala:40
 msgid "Configure keyboard behavior, layouts, and shortcuts"
-msgstr ""
+msgstr "Կարգավորել ստեղնաշարի վարքը, դասավորություններն և դյուրանցումները"
 
 #: src/Plug.vala:54 src/Plug.vala:117 src/Plug.vala:118 src/Plug.vala:119
 #: src/Plug.vala:120 src/Plug.vala:121
 msgid "Layout"
-msgstr ""
+msgstr "Դասավորություն"
 
 #: src/Plug.vala:55 src/Plug.vala:122 src/Plug.vala:123 src/Plug.vala:124
 #: src/Plug.vala:125
 msgid "Input Method"
-msgstr ""
+msgstr "Մուտքագրման եղանակ"
 
 #: src/Plug.vala:56 src/Plug.vala:126
 msgid "Shortcuts"
-msgstr ""
+msgstr "Դյուրանցումներ"
 
 #: src/Plug.vala:57 src/Plug.vala:127 src/Plug.vala:128 src/Plug.vala:129
 #: src/Plug.vala:130 src/Plug.vala:131 src/Plug.vala:132 src/Plug.vala:133
 msgid "Behavior"
-msgstr ""
+msgstr "Վարք"
 
 #: src/Plug.vala:118
 msgid "Switch layout"
-msgstr ""
+msgstr "Փոխել դասավորությունը"
 
 #: src/Plug.vala:119
 msgid "Compose Key"
-msgstr ""
+msgstr "Բաղադրման ստեղն"
 
 #: src/Plug.vala:120
 msgid "⌘ key behavior"
-msgstr ""
+msgstr "⌘ ստեղնի վարքը"
 
 #: src/Plug.vala:121
 msgid "Caps Lock behavior"
-msgstr ""
+msgstr "Caps Lock-ի վարքը"
 
 #: src/Plug.vala:123
 msgid "Switch engines"
-msgstr ""
+msgstr "Փոխել շարժիչը"
 
 #: src/Plug.vala:124
 msgid "Show candidate window"
-msgstr ""
+msgstr "Ցուցադրել թեկնածուների պատուհանը"
 
 #: src/Plug.vala:125
 msgid "Embed preedit text in application window"
-msgstr ""
+msgstr "Նախնական խմբագրման տեքստը ներդնել հավելվածի պատուհանում"
 
 #. / The name of Ctrl + C shortcut: "Edit -> Copy"
 #. / The name of Ctrl + V shortcut: "Edit -> Paste"
@@ -495,31 +499,31 @@ msgstr ""
 #: src/Shortcuts/Backend/ConflictsManager.vala:75
 #: src/Shortcuts/Backend/ConflictsManager.vala:77
 msgid "Edit"
-msgstr ""
+msgstr "Խմբագրում"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:67
 msgid "Copy"
-msgstr ""
+msgstr "Պատճենել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:69
 msgid "Paste"
-msgstr ""
+msgstr "Տեղադրել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:71
 msgid "Cut"
-msgstr ""
+msgstr "Կտրել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:73
 msgid "Undo"
-msgstr ""
+msgstr "Հետարկել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:75
 msgid "Redo"
-msgstr ""
+msgstr "Կրկնել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:77
 msgid "Find"
-msgstr ""
+msgstr "Գտնել"
 
 #. / The name of Ctrl + A shortcut: "Selection -> Select All"
 #. / The name of Ctrl + Right shortcut: "Selection -> Move Right by Word"
@@ -540,43 +544,43 @@ msgstr ""
 #: src/Shortcuts/Backend/ConflictsManager.vala:94
 #: src/Shortcuts/Backend/ConflictsManager.vala:96
 msgid "Selection"
-msgstr ""
+msgstr "Ընտրություն"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:80
 msgid "Select All"
-msgstr ""
+msgstr "Ընտրել բոլորը"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:82
 msgid "Move Right by Word"
-msgstr ""
+msgstr "Մեկ բառով աջ"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:84
 msgid "Move Left by Word"
-msgstr ""
+msgstr "Մեկ բառով ձախ"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:86
 msgid "Expand Selection"
-msgstr ""
+msgstr "Ընդլայնել ընտրությունը"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:88
 msgid "Shrink Selection"
-msgstr ""
+msgstr "Կրճատել ընտրությունը"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:90
 msgid "Expand Selection by Word"
-msgstr ""
+msgstr "Ընդլայնել ընտրությունը մեկ բառով"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:92
 msgid "Shrink Selection by Word"
-msgstr ""
+msgstr "Կրճատել ընտրությունը մեկ բառով"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:94
 msgid "Expand Selection Up"
-msgstr ""
+msgstr "Ընդլայնել ընտրությունը վերև"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:96
 msgid "Expand Selection Down"
-msgstr ""
+msgstr "Ընդլայնել ընտրությունը ներքև"
 
 #. / The name of Ctrl + S shortcut: "File -> Save"
 #. / The name of Ctrl + Shift + S shortcut: "File -> Save As"
@@ -595,506 +599,504 @@ msgstr ""
 #: src/Shortcuts/Backend/ConflictsManager.vala:111
 #: src/Shortcuts/Backend/ConflictsManager.vala:113
 msgid "File"
-msgstr ""
+msgstr "Ֆայլ"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:99
 msgid "Save"
-msgstr ""
+msgstr "Պահպանել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:101
 msgid "Save As"
-msgstr ""
+msgstr "Պահպանել որպես"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:103
 msgid "New"
-msgstr ""
+msgstr "Նոր"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:105
 #: src/Shortcuts/Backend/ShortcutsList.vala:70
 msgid "Close"
-msgstr ""
+msgstr "Փակել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:107
 msgid "New Tab"
-msgstr ""
+msgstr "Նոր ներդիր"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:109
 msgid "Restore Closed Tab"
-msgstr ""
+msgstr "Վերականգնել փակված ներդիրը"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:111
 msgctxt "keyboard"
 msgid "Refresh"
-msgstr ""
+msgstr "Թարմացնել"
 
 #: src/Shortcuts/Backend/ConflictsManager.vala:113
 msgid "Quit"
-msgstr ""
+msgstr "Փակել"
 
 #: src/Shortcuts/Backend/Shortcut.vala:53
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #: src/Shortcuts/Backend/Shortcut.vala:61
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 #: src/Shortcuts/Backend/Shortcut.vala:65
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #: src/Shortcuts/Backend/Shortcut.vala:69
 msgid "Meta"
-msgstr ""
+msgstr "Meta"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:69 src/Shortcuts/Shortcuts.vala:39
 msgid "Windows"
-msgstr ""
+msgstr "Պատուհաններ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:71
 msgid "Lower"
-msgstr ""
+msgstr "Ուղարկել հետին պլան"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:72
 msgid "Maximize"
-msgstr ""
+msgstr "Ընդլայնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:73
 msgid "Unmaximize"
-msgstr ""
+msgstr "Վերականգնել չափը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:74
 msgid "Toggle Maximized"
-msgstr ""
+msgstr "Փոխարկել ընդլայնումը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:75
 msgid "Hide"
-msgstr ""
+msgstr "Թաքցնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:76
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Փոխարկել լիաէկրան ռեժիմը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:77
 msgid "Toggle on all Workspaces"
-msgstr ""
+msgstr "Փոխարկել ցուցադրումը բոլոր աշխատանքային տարածքներում"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:78
 msgid "Toggle always on Top"
-msgstr ""
+msgstr "Փոխարկել «Միշտ վերևում» ռեժիմը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:79
 msgid "Cycle Windows"
-msgstr ""
+msgstr "Շրջել պատուհանների միջև"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:80
 msgid "Cycle Windows backwards"
-msgstr ""
+msgstr "Շրջել պատուհանների միջև հակառակ ուղղությամբ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:81
 msgid "Cycle Windows of application"
-msgstr ""
+msgstr "Շրջել հավելվածի պատուհանների միջև"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:82
 msgid "Cycle Windows of application backwards"
-msgstr ""
+msgstr "Շրջել հավելվածի պատուհանների միջև հակառակ ուղղությամբ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:83
 msgid "Tile Left"
-msgstr ""
+msgstr "Սալիկավորել ձախ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:84
 msgid "Tile Right"
-msgstr ""
+msgstr "Սալիկավորել աջ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:85
 msgid "Window Overview"
-msgstr ""
+msgstr "Պատուհանների ակնարկ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:86
 msgid "Show All Windows"
-msgstr ""
+msgstr "Ցուցադրել բոլոր պատուհանները"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:87
 msgid "Picture in Picture Mode"
-msgstr ""
+msgstr "«Պատկեր պատկերում» ռեժիմ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:88
 msgid "Move to display above"
-msgstr ""
+msgstr "Տեղափոխել վերևի էկրան"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:89
 msgid "Move to display below"
-msgstr ""
+msgstr "Տեղափոխել ներքևի էկրան"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:90
 msgid "Move to right display"
-msgstr ""
+msgstr "Տեղափոխել աջ էկրան"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:91
 msgid "Move to left display"
-msgstr ""
+msgstr "Տեղափոխել ձախ էկրան"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:95 src/Shortcuts/Shortcuts.vala:41
 msgid "Workspaces"
-msgstr ""
+msgstr "Աշխատանքային տարածքներ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:97
 msgid "Switch left"
-msgstr ""
+msgstr "Անցնել ձախ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:98
 msgid "Switch right"
-msgstr ""
+msgstr "Անցնել աջ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:99
 msgid "Switch to first"
-msgstr ""
+msgstr "Անցնել առաջինին"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:100
 msgid "Switch to new"
-msgstr ""
+msgstr "Անցնել նորին"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:101
 msgid "Switch to workspace 1"
-msgstr ""
+msgstr "Անցնել 1-ին աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:102
 msgid "Switch to workspace 2"
-msgstr ""
+msgstr "Անցնել 2-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:103
 msgid "Switch to workspace 3"
-msgstr ""
+msgstr "Անցնել 3-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:104
 msgid "Switch to workspace 4"
-msgstr ""
+msgstr "Անցնել 4-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:105
 msgid "Switch to workspace 5"
-msgstr ""
+msgstr "Անցնել 5-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:106
 msgid "Switch to workspace 6"
-msgstr ""
+msgstr "Անցնել 6-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:107
 msgid "Switch to workspace 7"
-msgstr ""
+msgstr "Անցնել 7-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:108
 msgid "Switch to workspace 8"
-msgstr ""
+msgstr "Անցնել 8-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:109
 msgid "Switch to workspace 9"
-msgstr ""
+msgstr "Անցնել 9-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:110
 msgid "Cycle workspaces"
-msgstr ""
+msgstr "Շրջել աշխատանքային տարածքների միջև"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:111
 msgid "Cycle workspaces backwards"
-msgstr ""
+msgstr "Շրջել աշխատանքային տարածքների միջև հակառակ ուղղությամբ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:112
 msgid "Move to workspace 1"
-msgstr ""
+msgstr "Տեղափոխել 1-ին աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:113
 msgid "Move to workspace 2"
-msgstr ""
+msgstr "Տեղափոխել 2-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:114
 msgid "Move to workspace 3"
-msgstr ""
+msgstr "Տեղափոխել 3-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:115
 msgid "Move to workspace 4"
-msgstr ""
+msgstr "Տեղափոխել 4-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:116
 msgid "Move to workspace 5"
-msgstr ""
+msgstr "Տեղափոխել 5-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:117
 msgid "Move to workspace 6"
-msgstr ""
+msgstr "Տեղափոխել 6-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:118
 msgid "Move to workspace 7"
-msgstr ""
+msgstr "Տեղափոխել 7-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:119
 msgid "Move to workspace 8"
-msgstr ""
+msgstr "Տեղափոխել 8-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:120
 msgid "Move to workspace 9"
-msgstr ""
+msgstr "Տեղափոխել 9-րդ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:121
 msgid "Move to left workspace"
-msgstr ""
+msgstr "Տեղափոխել ձախ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:122
 msgid "Move to right workspace"
-msgstr ""
+msgstr "Տեղափոխել աջ աշխատանքային տարածք"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:126 src/Shortcuts/Shortcuts.vala:43
 msgid "Screenshots"
-msgstr ""
+msgstr "Էկրանի նկարներ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:127
 msgid "Grab the whole screen"
-msgstr ""
+msgstr "Նկարել ամբողջ էկրանը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:128
 msgid "Copy the whole screen to clipboard"
-msgstr ""
+msgstr "Պատճենել ամբողջ էկրանը սեղմատախտակին"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:129
 msgid "Grab the current window"
-msgstr ""
+msgstr "Նկարել ընթացիկ պատուհանը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:130
 msgid "Copy the current window to clipboard"
-msgstr ""
+msgstr "Պատճենել ընթացիկ պատուհանը սեղմատախտակին"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:131
 msgid "Select an area to grab"
-msgstr ""
+msgstr "Ընտրել նկարվող տարածքը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:132
 msgid "Copy an area to clipboard"
-msgstr ""
+msgstr "Պատճենել տարածքը սեղմատախտակին"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:136 src/Shortcuts/Shortcuts.vala:45
 msgid "Applications"
-msgstr "Ծրագրեր"
+msgstr "Հավելվածներ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:137
 msgid "Email"
-msgstr ""
+msgstr "Էլ. փոստ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:138
 msgid "Home Folder"
-msgstr ""
+msgstr "Անձնական պանակ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:139
 msgid "Music"
-msgstr ""
+msgstr "Երաժշտություն"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:140
 msgid "Terminal"
-msgstr ""
+msgstr "Տերմինալ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:141
 msgid "Internet Browser"
-msgstr ""
+msgstr "Վեբ դիտարկիչ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:142
 msgid "Launch first dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի առաջին տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:143
 msgid "Launch second dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի երկրորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:144
 msgid "Launch third dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի երրորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:145
 msgid "Launch fourth dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի չորրորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:146
 msgid "Launch fifth dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի հինգերորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:147
 msgid "Launch sixth dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի վեցերորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:148
 msgid "Launch seventh dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի յոթերորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:149
 msgid "Launch eighth dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի ութերորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:150
 msgid "Launch ninth dock item"
-msgstr ""
+msgstr "Գործարկել Dock-ի իններորդ տարրը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:154 src/Shortcuts/Shortcuts.vala:47
 msgid "Media"
-msgstr ""
+msgstr "Մեդիա"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:155
 msgid "Volume Up"
-msgstr ""
+msgstr "Բարձրացնել ձայնը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:156
 msgid "Volume Down"
-msgstr ""
+msgstr "Իջեցնել ձայնը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:157
 msgid "Mute"
-msgstr ""
+msgstr "Խլացնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:158
 msgid "Play/Pause"
-msgstr ""
+msgstr "Նվագարկել/Դադարեցնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:159
 msgid "Pause"
-msgstr ""
+msgstr "Դադարեցնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:160
 msgid "Stop"
-msgstr ""
+msgstr "Կանգնեցնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:161
 msgid "Previous Track"
-msgstr ""
+msgstr "Նախորդ երգը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:162
 msgid "Next Track"
-msgstr ""
+msgstr "Հաջորդ երգը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:163
 msgid "Eject"
-msgstr ""
+msgstr "Դուրս հանել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:167
 msgid "Universal Access"
-msgstr ""
+msgstr "Մատչելիություն"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:168
 msgid "Decrease Text Size"
-msgstr ""
+msgstr "Փոքրացնել տեքստի չափը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:169
 msgid "Increase Text Size"
-msgstr ""
+msgstr "Մեծացնել տեքստի չափը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:170
 msgid "Magnifier Zoom in"
-msgstr ""
+msgstr "Խոշորացույց՝ խոշորացնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:171
 msgid "Magnifier Zoom out"
-msgstr ""
+msgstr "Խոշորացույց՝ փոքրացնել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:172
 msgid "Toggle On Screen Keyboard"
-msgstr ""
+msgstr "Փոխարկել էկրանային ստեղնաշարը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:173
 msgid "Toggle Screenreader"
-msgstr ""
+msgstr "Փոխարկել էկրանի ընթերցիչը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:177 src/Shortcuts/Shortcuts.vala:51
 msgid "System"
-msgstr ""
+msgstr "Համակարգ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:179
 msgid "Lock"
-msgstr ""
+msgstr "Կողպել"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:180
 msgid "Log Out"
-msgstr ""
+msgstr "Դուրս գալ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:181
 msgid "Cycle display mode"
-msgstr ""
+msgstr "Շրջել էկրանի ռեժիմների միջև"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:185
 msgid "Keyboard Layouts"
-msgstr ""
+msgstr "Ստեղնաշարի դասավորություններ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:186
 msgid "Switch Keyboard Layout"
-msgstr ""
+msgstr "Փոխել ստեղնաշարի դասավորությունը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:187
 msgid "Switch Keyboard Layout Backwards"
-msgstr ""
+msgstr "Փոխել ստեղնաշարի դասավորությունը հակառակ ուղղությամբ"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:188
 msgid "Enable Emoji Typing"
-msgstr ""
+msgstr "Միացնել emoji-ների մուտքագրումը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:189
 msgid "Enable Unicode Typing"
-msgstr ""
+msgstr "Միացնել Unicode-ի մուտքագրումը"
 
 #: src/Shortcuts/Backend/ShortcutsList.vala:193 src/Shortcuts/Shortcuts.vala:53
 msgid "Custom"
-msgstr ""
+msgstr "Հատուկ"
 
 #: src/Shortcuts/Widgets/AppChooser.vala:15
 msgid "Search Applications"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Որոնել հավելվածներ"
 
 #: src/Shortcuts/Widgets/AppChooser.vala:33
 msgid "Type in a custom command"
-msgstr ""
+msgstr "Մուտքագրեք հատուկ հրաման"
 
 #. TRANSLATORS: This string is used by screen reader
 #: src/Shortcuts/Widgets/AppChooser.vala:50
 msgid "Select an app"
-msgstr ""
+msgstr "Ընտրեք հավելված"
 
 #: src/Shortcuts/Widgets/CustomShortcutListBox.vala:21
 msgid "Add Shortcut"
-msgstr ""
+msgstr "Ավելացնել դյուրանցում"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:66
 msgid "Custom Command"
-msgstr ""
+msgstr "Հատուկ հրաման"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:123
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:106
 msgid "Set New Shortcut"
-msgstr ""
+msgstr "Սահմանել նոր դյուրանցում"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:128
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:116
 msgid "Disable"
-msgstr ""
+msgstr "Անջատել"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:221
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:194
 msgid "Enter new shortcut…"
-msgstr ""
+msgstr "Մուտքագրեք նոր դյուրանցումը…"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:294
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:277
 msgid "Unable to set new shortcut due to conflicts"
-msgstr ""
+msgstr "Հնարավոր չէ սահմանել նոր դյուրանցումը հակասությունների պատճառով"
 
 #: src/Shortcuts/Widgets/CustomShortcutRow.vala:295
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:278
 #, c-format
 msgid "“%s” is already used for “%s → %s”."
-msgstr ""
+msgstr "«%s»-ն արդեն օգտագործվում է «%s → %s»-ի համար։"
 
 #: src/Shortcuts/Widgets/ShortcutListBox.vala:111
-#, fuzzy
-#| msgid "Default"
 msgid "Reset to Default"
-msgstr "Նախնական"
+msgstr "Վերականգնել լռելյայնը"
 
 #: src/Shortcuts/Shortcuts.vala:49
 msgid "Accessibility"
-msgstr ""
+msgstr "Մատչելիություն"
 
 #~ msgid "Add…"
 #~ msgstr "Ավելացնել..."
