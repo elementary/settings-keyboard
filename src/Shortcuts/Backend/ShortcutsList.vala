@@ -74,6 +74,7 @@ namespace Keyboard.Shortcuts {
             add_action (SectionID.WINDOWS, Schema.WM, _("Toggle Maximized"), "toggle-maximized");
             add_action (SectionID.WINDOWS, Schema.WM, _("Hide"), "minimize");
             add_action (SectionID.WINDOWS, Schema.WM, _("Toggle Fullscreen"), "toggle-fullscreen");
+            add_action (SectionID.WINDOWS, Schema.WM, _("Show Menu"), "activate-window-menu");
             add_action (SectionID.WINDOWS, Schema.WM, _("Toggle on all Workspaces"), "toggle-on-all-workspaces");
             add_action (SectionID.WINDOWS, Schema.WM, _("Toggle always on Top"), "toggle-above");
             add_action (SectionID.WINDOWS, Schema.WM, _("Cycle Windows"), "switch-windows");
