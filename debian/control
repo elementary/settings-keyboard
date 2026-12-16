@@ -24,7 +24,7 @@ Depends: ibus,
          ${misc:Depends},
          ${shlibs:Depends}
 Enhances: io.elementary.settings
-Recommends: gala (>= 8.2.0)
+Recommends: gala (>= 9.0.0)
 Description: Settings plugin for keyboard settings
  This plug can be used to change several keyboard settings, for example the
  delay and speed of the key repetition, or the cursor blinking speed. You can
