@@ -1,3 +1,9 @@
+io.elementary.settings.keyboard (9.1.0) noble; urgency=medium
+
+  * Release 9.1.0 (#585)
+
+ -- elementary <builds@elementary.io>  Wed, 23 Dec 2026 15:49:01 +0000
+
 io.elementary.settings.keyboard (9.0.0) noble; urgency=medium
 
   * Release 9.0.0 (#581)
