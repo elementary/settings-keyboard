@@ -15,7 +15,7 @@ Build-Depends: debhelper-compat (= 13),
                meson,
                valac (>= 0.22)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/switchboard-plug-keyboard
+Homepage: https://github.com/elementary/settings-keyboard
 
 Package: io.elementary.settings.keyboard
 Architecture: any
